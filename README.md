@@ -1,2 +1,2 @@
-# identity-7.github.io
+# A mirror for projects.
 Currently unlicensed.
